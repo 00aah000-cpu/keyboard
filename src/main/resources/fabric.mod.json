@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "keyboard",
+	"version": "${version}",
+	"name": "Keyboard",
+	"description": "A customizable on-screen keyboard and mouse overlay. Shows your key presses anywhere on screen with a full or small layout, custom click color, adjustable size and drag-to-place positioning.",
+	"authors": [
+		"eightsjj"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/keyboard/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.eightsjj.keyboard.KeyboardMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
